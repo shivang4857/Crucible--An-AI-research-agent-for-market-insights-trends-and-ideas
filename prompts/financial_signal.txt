@@ -1,0 +1,1 @@
+Financial signal agent prompt. The executable prompt is embedded in nodes/financial_signal_agent.py to preserve the required output contract from prompt.txt.

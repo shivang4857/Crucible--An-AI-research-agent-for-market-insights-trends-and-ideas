@@ -1,0 +1,1 @@
+Moat builder agent prompt. The executable prompt is embedded in nodes/moat_builder_agent.py to preserve the required output contract from prompt.txt.

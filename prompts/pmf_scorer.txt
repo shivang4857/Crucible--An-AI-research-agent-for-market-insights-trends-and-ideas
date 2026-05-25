@@ -1,0 +1,1 @@
+PMF scorer prompt. The executable prompt is embedded in nodes/pmf_scorer.py to preserve the required output contract from prompt.txt.

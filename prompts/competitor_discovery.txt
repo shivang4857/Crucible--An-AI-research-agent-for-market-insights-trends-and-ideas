@@ -1,0 +1,1 @@
+Competitor discovery agent prompt. The executable prompt is embedded in nodes/competitor_discovery_agent.py to preserve the required output contract from prompt.txt.

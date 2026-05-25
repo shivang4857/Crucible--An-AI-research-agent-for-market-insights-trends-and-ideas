@@ -1,0 +1,1 @@
+Investor narrative agent prompt. The executable prompt is embedded in nodes/investor_narrative_agent.py to preserve the required output contract from prompt.txt.

@@ -1,0 +1,1 @@
+Market research agent prompt. The executable prompt is embedded in nodes/market_research_agent.py to preserve the required output contract from prompt.txt.

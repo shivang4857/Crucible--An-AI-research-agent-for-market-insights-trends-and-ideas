@@ -1,0 +1,14 @@
+anthropic
+langgraph
+langchain-core
+fastapi
+uvicorn
+streamlit
+praw
+google-api-python-client
+requests
+python-dotenv
+pymongo
+pytest
+httpx
+pydantic
